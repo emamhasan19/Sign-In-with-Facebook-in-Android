@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sign In with Facebook Android</string>
+    
+    <!-- Facebook Configuration -->
+    <string name="facebook_app_id">Your_Facebook_App_ID</string>
+    <string name="fb_login_protocol_scheme">fbYour_Facebook_App_ID</string>
+    <string name="facebook_client_token">Your_Facebook_Client_Token</string>
+    
+    <!-- UI Strings -->
+    <string name="facebook_sign_in">Sign In with Facebook</string>
+    <string name="profile_title">User Profile</string>
+</resources>
